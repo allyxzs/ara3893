@@ -1,0 +1,33 @@
+{
+ "n": 3893,
+ "name": "Journey Diary",
+ "function": "local diary of barriers and wins in accessible transport with a timeline",
+ "palette": "#fdba74",
+ "layout": "ledger",
+ "port": 38930,
+ "defaults": [
+  48.0,
+  7.0,
+  18.0,
+  30.0
+ ],
+ "result": [
+  14.58,
+  37.5,
+  1.6,
+  11.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Barriers recorded",
+  "Wins recorded",
+  "Days covered"
+ ],
+ "outputs": [
+  "Barrier share of entries (%)",
+  "Win share of entries (%)",
+  "Entries per day",
+  "Net wins minus barriers"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"14\" y=\"48\" width=\"92\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"#fdba74\" stroke-width=\"7\"/><path d=\"M32 48 V64 M52 48 V64 M72 48 V64 M92 48 V64\" stroke=\"#fdba74\" stroke-width=\"5\"/></svg>"
+}
